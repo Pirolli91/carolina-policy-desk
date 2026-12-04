@@ -1,0 +1,22 @@
+{
+  "key": "carolina-policy-desk",
+  "title": "Carolina Policy Desk",
+  "division": "Policy & development",
+  "region": "North Carolina",
+  "description": "Follow decisions from Raleigh to Mebane and see when each change affects water, schools, property, or small business.",
+  "notesIntro": "Official sources for enacted laws, proposed actions, permits, and local decisions.",
+  "footer": "Tosson · North Carolina public affairs",
+  "color": "#81502e",
+  "deep": "#533e33",
+  "pale": "#f4ede2",
+  "highlight": "#e9cc90",
+  "private": false,
+  "photo": {
+    "alt": "The North Carolina Legislative Building in Raleigh.",
+    "place": "Legislative Building, Raleigh",
+    "credit": "Jmturner, North Carolina Legislative Building, March 21, 2008. The photographer dedicated the original to the public domain.",
+    "url": "https://commons.wikimedia.org/wiki/File:North-Carolina-Legislative-Building-20080321.jpeg",
+    "license": null,
+    "licenseUrl": null
+  }
+}

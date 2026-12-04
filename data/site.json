@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-04",
+  "title": "Carolina Policy Desk",
+  "timezone": "America/New_York",
+  "topics": {
+    "water": "Water & environment",
+    "schools": "Education & charters",
+    "property": "Property & HOAs",
+    "business": "Small business & contracts",
+    "tax": "Taxes",
+    "local": "Local development"
+  },
+  "records": [
+    {
+      "id": "private-well-inspectors",
+      "topic": "water",
+      "area": "Statewide",
+      "status": "Proposed rule",
+      "date": "2026-12-01",
+      "dateLabel": "Notice published",
+      "title": "Who can enforce private-well rules?",
+      "change": "The December Register proposes updating how North Carolina authorizes local health department staff to enforce sanitation and certain private drinking-water well rules. The notice proposes replacing 15A NCAC 01O .0101–.0109 with .0201–.0211.",
+      "why": "For a home that would use a private well, the rulemaking concerns the officials authorized to inspect and enforce well requirements.",
+      "publisher": "NC Office of Administrative Hearings",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "NC Register 41:11, printed pp. 1137–1143",
+          "url": "https://files.nc.gov/oah/documents/2026-12/Volume-41-Issue-11-December-1-2026.pdf?VersionId=EdwF1G3ZCvyPC5uid7Aonv25RdHkQnxj#page=24"
+        },
+        {
+          "label": "Register issue index",
+          "url": "https://www.oah.nc.gov/documents/north-carolina-register"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-17",
+          "label": "Public hearing",
+          "time": "2 p.m. ET"
+        },
+        {
+          "date": "2027-02-01",
+          "label": "Written comments due"
+        }
+      ],
+      "readingNote": "The notice gives April 1, 2027 as a proposed effective date. Adoption and final effective date require a later record."
+    },
+    {
+      "id": "swia-december",
+      "topic": "water",
+      "area": "Statewide",
+      "status": "Meeting notice",
+      "date": "2026-12-01",
+      "dateLabel": "Notice published",
+      "title": "Water authority schedules its December funding meeting",
+      "change": "The State Water Infrastructure Authority announced its December 9 meeting. DEQ lists that date for award consideration of emerging-contaminant study applications submitted by November 2.",
+      "why": "Water systems and prospective technical partners can look for the actual award decisions in the published minutes.",
+      "publisher": "NC DEQ",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "December meeting notice",
+          "url": "https://www.deq.nc.gov/news/press-releases/2026/12/01/state-water-infrastructure-authority-meet-person-and-teleconference-dec-9-2026"
+        },
+        {
+          "label": "Application and award calendar",
+          "url": "https://www.deq.nc.gov/about/divisions/water-infrastructure/emerging-contaminants-pfas-funding"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-09",
+          "label": "Authority meeting"
+        }
+      ],
+      "readingNote": "November 2 was the application cutoff for this round. Project selection and award amounts require the decision record."
+    },
+    {
+      "id": "hub-attestation",
+      "topic": "business",
+      "area": "Statewide",
+      "status": "Window closed",
+      "date": "2026-11-30",
+      "dateLabel": "Window ended",
+      "title": "The expedited HUB-to-NCSBE route closed",
+      "change": "DOA gave eligible businesses that held HUB certification on July 7 a temporary route to state small-business certification. The announced October 26–November 30 window has ended. DOA also describes the ordinary NCSBE certification route through eVP.",
+      "why": "A small contractor pursuing state work can check the regular eligibility and registration instructions before describing its certification in a bid.",
+      "publisher": "NC Department of Administration",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "DOA deadline announcement",
+          "url": "https://www.doa.nc.gov/news/press-releases/2026/10/09/eligible-hub-businesses-can-become-small-business-certified-starting-october-26"
+        },
+        {
+          "label": "NCSBE certification criteria",
+          "url": "https://www.doa.nc.gov/divisions/small-business-enterprise/certification"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "State certification and federal SAM registration are separate processes."
+    },
+    {
+      "id": "chemours-groundwater",
+      "topic": "water",
+      "area": "Lower Cape Fear",
+      "status": "Agency action",
+      "date": "2026-11-09",
+      "dateLabel": "Direction issued",
+      "title": "DEQ directs Chemours to revise its groundwater cleanup plan",
+      "change": "DEQ identified gaps in the company’s assessment and corrective action plan under the 2019 consent order. The agency requested a broader assessment of PFAS associated with Fayetteville Works and a revised groundwater restoration plan.",
+      "why": "For downstream communities, the revisions concern what is sampled and what remedy is proposed. Cleanup progress depends on subsequent fieldwork and agency review.",
+      "publisher": "NC DEQ",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "DEQ’s direction and linked correspondence",
+          "url": "https://www.deq.nc.gov/news/press-releases/2026/11/09/ncdeq-directs-chemours-address-deficiencies-its-plans-clean-pfas-contamination"
+        }
+      ],
+      "milestones": []
+    },
+    {
+      "id": "mebane-streets",
+      "topic": "local",
+      "area": "Mebane",
+      "status": "Agenda item",
+      "date": "2026-11-02",
+      "dateLabel": "Meeting date",
+      "title": "Street resurfacing and public works contracts reach the council agenda",
+      "change": "The Mebane agenda listed an extension of Turner Asphalt’s street-repair and resurfacing contract and a separate contract award item for the Public Works Shop renovation.",
+      "why": "Residents tracking paving or bidding opportunities can compare the agenda with the approved minutes before relying on an award.",
+      "publisher": "City of Mebane",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Council agenda, items 8–9",
+          "url": "https://storage.googleapis.com/proudcity/mebanenc/2026/10/agenda-november-2-2026-3172028a.pdf"
+        },
+        {
+          "label": "Meeting records",
+          "url": "https://cityofmebanenc.gov/council-meetings/"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The agenda establishes the matters listed for consideration. The final vote was not verified for this edition."
+    },
+    {
+      "id": "hawbridge",
+      "topic": "schools",
+      "area": "Alamance County",
+      "status": "Admissions window",
+      "date": "2026-11-01",
+      "dateLabel": "Applications opened",
+      "title": "Hawbridge opens its 2027–28 admissions cycle",
+      "change": "The Hawbridge School names November 1 as the opening of its 2027–28 application cycle. Its admissions office directs families to Lotterease and explains the lottery and waiting-list process.",
+      "why": "Families comparing charter options can start this application on a different timetable from the Haw River school’s January opening.",
+      "publisher": "The Hawbridge School",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "School admissions and application link",
+          "url": "https://thehawbridgeschool.org/Admissions/"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The school page reviewed establishes the opening date. The final application cutoff was not confirmed."
+    },
+    {
+      "id": "west-ten-gym",
+      "topic": "local",
+      "area": "Mebane",
+      "status": "Council approval",
+      "date": "2026-09-08",
+      "dateLabel": "Council vote",
+      "title": "Mebane approves shared-use agreement for a future school gym",
+      "change": "The council voted 5–0 to enter a memorandum with Orange County Schools for the elementary school planned on West Ten Road. The city expects after-hours recreation use. The school opening was projected for 2029.",
+      "why": "Families following recreation access can distinguish this agreement from a completed gym or a confirmed school opening.",
+      "publisher": "City of Mebane",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "City meeting recap, item 9",
+          "url": "https://positivelymebane.com/wp-content/uploads/September-2026-City-Council-Recap.pdf#page=1"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The city described a future financing agreement and no immediate financial impact from the memorandum."
+    },
+    {
+      "id": "data-center-moratorium",
+      "topic": "local",
+      "area": "Alamance County",
+      "status": "County action",
+      "date": "2026-08-17",
+      "dateLabel": "Commission meeting",
+      "title": "Alamance pauses data-center development while rules are studied",
+      "change": "County planning materials confirm a one-year data-center moratorium adopted by commissioners and refer to their August 17 meeting. Planning staff described a work program leading to a proposal for county commissioners.",
+      "why": "Land buyers and nearby residents can follow the county’s future standards and check whether a particular site falls under county or municipal jurisdiction.",
+      "publisher": "Alamance County",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "County Planning Board packet, printed p. 6",
+          "url": "https://www.alamancecountync.gov/Documents/Property%20and%20Records/Planning/Boards/Planning%20Board/Planning%20Board%20Calendars%20and%20Agendas/Agenda/November%202026%20PB%20Agenda%20Packet.pdf?t=202611121033100#page=6"
+        },
+        {
+          "label": "County commission meeting archive",
+          "url": "https://www.alamancecountync.gov/government/board_of_commissioners/meetings/index.php"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The county’s planning materials leave adoption, extension or expiration of a later framework open."
+    },
+    {
+      "id": "nc-income-tax",
+      "topic": "tax",
+      "area": "Statewide",
+      "status": "Enacted law",
+      "date": "2026-07-07",
+      "dateLabel": "Law enacted",
+      "title": "State fixes the individual income-tax rate for 2027–29",
+      "change": "Section 44.1 of S.L. 2026-41 sets a 3.49% rate for tax years 2027–29. The 2026 rate is 3.99%. The new schedule also sets 3.24% for 2030–32 and 2.99% starting in 2033, subject to later statutory triggers and any future legislation.",
+      "why": "Households with contract or rental income can model tax years separately using the rate applicable to that year’s North Carolina taxable income.",
+      "publisher": "NC General Assembly",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Session law, section 44.1",
+          "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html"
+        },
+        {
+          "label": "Legislative analysis",
+          "url": "https://www.ncleg.gov/Legislation/SummariesPublication/Summary/2026/11/S257-SMSV-136(sl)-v-4/"
+        },
+        {
+          "label": "DOR rate page citing the earlier law",
+          "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "label": "First calendar tax year at 3.49%"
+        }
+      ],
+      "effectiveDate": "2026-07-07",
+      "readingNote": "The DOR rate page reviewed still describes S.L. 2023-134 and earlier triggers. The enacted 2026 session law controls this comparison."
+    },
+    {
+      "id": "state-contracting",
+      "topic": "business",
+      "area": "Statewide",
+      "status": "Enacted law",
+      "date": "2026-07-07",
+      "dateLabel": "Law enacted",
+      "title": "North Carolina moves small-business certification to Purchase & Contract",
+      "change": "S.L. 2026-41 repealed statutory authorities for the HUB Office. DOA transferred the NCSBE program to its Purchase & Contract division and issued instructions covering draft, pending and existing state procurements.",
+      "why": "Vendors responding to a state solicitation should read any addendum and use the current state certification program.",
+      "publisher": "NC General Assembly and NC DOA",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "DOA implementation notice",
+          "url": "https://www.doa.nc.gov/html/hub-elimination-notice"
+        },
+        {
+          "label": "2026 appropriations act",
+          "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html"
+        },
+        {
+          "label": "NCSBE certification",
+          "url": "https://www.doa.nc.gov/divisions/small-business-enterprise/certification"
+        }
+      ],
+      "milestones": [],
+      "effectiveDate": "2026-07-07"
+    },
+    {
+      "id": "remote-charter-formula",
+      "topic": "schools",
+      "area": "Statewide",
+      "status": "Enacted law",
+      "date": "2026-07-07",
+      "dateLabel": "Law enacted",
+      "title": "New funding formula for remote charter schools starts in 2027–28",
+      "change": "Section 7.59 uses the statewide average per-pupil allocation to fund each child at a remote charter school beginning in the 2027–28 school year. The previous calculation used the local school unit where the charter was located.",
+      "why": "Families comparing remote and campus-based options can identify which schools the funding change covers. Each school still publishes its own enrollment schedule.",
+      "publisher": "NC General Assembly",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Legislative analysis of section 7.59",
+          "url": "https://www.ncleg.gov/Legislation/SummariesPublication/Summary/2026/9/S257-SMBN-98(sl)-v-1/"
+        },
+        {
+          "label": "Session law, section 7.59",
+          "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html"
+        }
+      ],
+      "milestones": [],
+      "effectiveDate": "2026-07-07"
+    },
+    {
+      "id": "alamance-property-rates",
+      "topic": "tax",
+      "area": "Alamance County",
+      "status": "Published rates",
+      "date": "2026-07-01",
+      "dateLabel": "Schedule dated",
+      "title": "County publishes the FY 2026–27 property-tax rates",
+      "change": "Alamance Tax Administration lists $0.4940 countywide and $0.3700 for Mebane per $100 of assessed value. Its schedule separately lists municipal and special-district rates.",
+      "why": "For an Alamance-side parcel inside Mebane, the county and city lines alone total $0.8640 per $100. Applicable districts and assessments depend on the parcel.",
+      "publisher": "Alamance County Tax Administration",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "County rate schedule, first page",
+          "url": "https://www.alamancecountync.gov/Documents/Property%20and%20Records/Tax/Other%20Tax%20Information/2026%20Tax%20Rates.pdf?t=202609181553470#page=1"
+        }
+      ],
+      "milestones": [],
+      "effectiveDate": "2026-07-01",
+      "readingNote": "The parcel’s GIS and tax records identify its county, municipal boundary and fire district."
+    },
+    {
+      "id": "forge-creek",
+      "topic": "property",
+      "area": "Statewide",
+      "status": "Court opinion",
+      "date": "2026-05-20",
+      "dateLabel": "Opinion filed",
+      "title": "Appeals court sends a driveway design dispute back to trial",
+      "change": "In Smith v. Forge Creek, the Court of Appeals held that the owners expanded a driveway beyond conditional written approval. Conflicting evidence about the committee’s exercise of discretion required a trial on that issue.",
+      "why": "For an architectural application, the written approval, attached drawings and the actual scope of work can each matter to a later dispute.",
+      "publisher": "NC Court of Appeals",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Published opinion, COA25-1072",
+          "url": "https://www.nccourts.gov/documents/appellate-court-opinions/smith-v-forge-creek-at-flowers-plantation-homeowners-assn-inc"
+        },
+        {
+          "label": "G.S. Chapter 47F",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_47F.html"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The entry reports this dated appellate disposition. Any later trial result or question about a different property requires separate records."
+    },
+    {
+      "id": "federal-pfas-timing",
+      "topic": "water",
+      "area": "Federal / NC",
+      "status": "Proposed rule",
+      "date": "2026-05-20",
+      "dateLabel": "Proposal published",
+      "title": "EPA proposes a two-year extension process for PFOA and PFOS",
+      "change": "EPA proposed allowing qualifying water systems to request two more years, through 2031, to comply with the PFOA and PFOS drinking-water limits. The proposal retained the levels for those two chemicals. The published comment deadline was July 20.",
+      "why": "Public water systems and their customers can track the proposal without budgeting around an assumed extension.",
+      "publisher": "US Environmental Protection Agency",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Official Federal Register PDF, 91 FR 29425",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/pdf/2026-10086.pdf"
+        },
+        {
+          "label": "EPA docket summary",
+          "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-07-20",
+          "label": "Public comment cutoff"
+        }
+      ],
+      "readingNote": "Docket EPA-HQ-OW-2025-1742. This record describes the proposal and closed public comment period."
+    },
+    {
+      "id": "epa-nc-water",
+      "topic": "water",
+      "area": "Statewide",
+      "status": "Funding announced",
+      "date": "2026-05-19",
+      "dateLabel": "Allotment announced",
+      "title": "EPA announces $30.118 million for North Carolina drinking water",
+      "change": "EPA Region 4 announced North Carolina’s emerging-contaminants allotment through the program for small or disadvantaged communities. PFAS in drinking water is a focus of the funding.",
+      "why": "The state-level allotment is a lead for following later community projects, procurement notices and technical-assistance needs.",
+      "publisher": "EPA Region 4",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "North Carolina allotment announcement",
+          "url": "https://www.epa.gov/newsreleases/epa-announces-301-million-north-carolina-address-pfas-drinking-water"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The figure is a statewide allotment. Individual utility awards and consulting contracts require subsequent records."
+    },
+    {
+      "id": "h1212",
+      "topic": "property",
+      "area": "Statewide",
+      "status": "Bill in committee",
+      "date": "2026-05-05",
+      "dateLabel": "Committee referral",
+      "title": "House committee receives proposal on solar, gardens and accessory dwellings",
+      "change": "HB 1212 would amend G.S. 47F-3-102 to restrict HOA limits on certain solar panels, edible or pollinator gardens and compliant accessory dwellings. Its official history lists referral to the House Rules committee on May 5.",
+      "why": "A buyer or homeowner can track this proposal alongside the recorded declaration and governing law when comparing lots or planning improvements.",
+      "publisher": "NC General Assembly",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "House bill history",
+          "url": "https://www.ncleg.gov/BillLookup/2025/H1212"
+        },
+        {
+          "label": "Edition 1, sections 1–2",
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H1212v1.pdf"
+        },
+        {
+          "label": "Published Chapter 47F",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_47F.html"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "The history reviewed records a referral. Individual projects still follow the applicable law and recorded declaration."
+    },
+    {
+      "id": "s1043",
+      "topic": "water",
+      "area": "Statewide",
+      "status": "Bill in committee",
+      "date": "2026-05-04",
+      "dateLabel": "Committee referral",
+      "title": "Senate committee receives the 2026 Water Safety Act",
+      "change": "SB 1043 proposes a state PFAS mitigation fund. The introduced text calls for $56 million in recurring funding in FY 2026–27 for that fund and $14 million for research through the NC Collaboratory. The Senate history records a Rules committee referral.",
+      "why": "Water system managers and research partners can watch the bill number separately from open funding solicitations.",
+      "publisher": "NC General Assembly",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Senate bill history",
+          "url": "https://www.ncleg.gov/BillLookup/2025/S1043"
+        },
+        {
+          "label": "Edition 1, sections 1–3",
+          "url": "https://ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1043v1.pdf"
+        }
+      ],
+      "milestones": [],
+      "readingNote": "Amounts in the bill are proposals. An actual grant would require an appropriation and a separate application notice."
+    },
+    {
+      "id": "county-revaluation",
+      "topic": "tax",
+      "area": "Alamance County",
+      "status": "Assessment schedule",
+      "date": "2026-03-02",
+      "dateLabel": "Commission briefing dated",
+      "title": "Alamance sets the reference date for its 2027 revaluation",
+      "change": "A March commission briefing identified January 1, 2027 as the effective date of the countywide revaluation. The tax office now schedules notices for February 15, 2027.",
+      "why": "An owner can compare the parcel record with the new assessment when the notice arrives. The eventual tax bill also depends on adopted rates.",
+      "publisher": "Alamance County Tax Department",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Commission briefing, March 2",
+          "url": "https://pub-alamance-nc.escribemeetings.com/filestream.ashx?DocumentId=5483"
+        },
+        {
+          "label": "Tax office schedule and appeals",
+          "url": "https://www.alamancecountync.gov/property_records/tax/2027_revaluation___appeals.php"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "label": "Revaluation reference date"
+        },
+        {
+          "date": "2027-02-15",
+          "label": "County plans to mail value notices"
+        }
+      ]
+    },
+    {
+      "id": "acs-admissions",
+      "topic": "schools",
+      "area": "Alamance County",
+      "status": "Scheduled window",
+      "date": "2027-01-01",
+      "dateLabel": "Scheduled opening",
+      "title": "Alamance Community School sets its 2027–28 application window",
+      "change": "The school’s admissions calendar opens K–8 applications at 9 a.m. on January 1. Families must apply by February 28 at 11:59 p.m. to participate in the lottery. The current admissions page lists March 11 at 9 a.m. for the drawing.",
+      "why": "Families in Haw River and Mebane can set a single application reminder and track each school’s lottery separately.",
+      "publisher": "Alamance Community School",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "School admissions calendar and FAQ",
+          "url": "https://www.alamancecommunityschool.net/admissions"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "label": "Applications open",
+          "time": "9 a.m. ET"
+        },
+        {
+          "date": "2027-02-28",
+          "label": "Lottery application cutoff",
+          "time": "11:59 p.m. ET"
+        },
+        {
+          "date": "2027-03-11",
+          "label": "Public admissions lottery",
+          "time": "9 a.m. ET"
+        }
+      ],
+      "readingNote": "Scheduled dates are school-specific and can change. Times are shown in the school’s local time."
+    },
+    {
+      "id": "mebane-lotus",
+      "topic": "local",
+      "area": "Mebane",
+      "status": "Agenda item",
+      "date": "2026-12-07",
+      "dateLabel": "Hearing scheduled",
+      "title": "Mebane weighs incentives for a potential Lotus Bakeries expansion",
+      "change": "The December 7 packet describes a potential $302.64 million investment and 224 new jobs. Staff propose a $1.51 million city incentive package. The item includes performance agreements for an expansion still under consideration.",
+      "why": "Residents can follow what the city would pay, the performance conditions and whether the company ultimately invests.",
+      "publisher": "City of Mebane",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Agenda item 5A, packet p. 38",
+          "url": "https://storage.googleapis.com/proudcity/mebanenc/2026/12/december-7-2026-council-packet-eca19afe.pdf#page=38"
+        },
+        {
+          "label": "City meeting, agenda and full packet",
+          "url": "https://cityofmebanenc.gov/meetings/city-council-meeting-december-7-2026/"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-07",
+          "label": "Incentive public hearing",
+          "time": "6 p.m. ET meeting"
+        }
+      ]
+    },
+    {
+      "id": "mebane-fire-station",
+      "topic": "local",
+      "area": "Mebane",
+      "status": "Agenda item",
+      "date": "2026-12-07",
+      "dateLabel": "Council consideration scheduled",
+      "title": "Proposed fourth Mebane fire station advances to a design decision",
+      "change": "Staff recommend a $475,000 design and preconstruction agreement within a proposed $6.6 million project budget. The planned three-bay station would stand on Senator Ralph Scott Parkway. The vote is scheduled for December 7.",
+      "why": "For residents and contractors, the pending vote concerns initial design work. A construction award and the station opening are later milestones.",
+      "publisher": "City of Mebane",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Agenda item 7, packet p. 91",
+          "url": "https://storage.googleapis.com/proudcity/mebanenc/2026/12/december-7-2026-council-packet-eca19afe.pdf#page=91"
+        },
+        {
+          "label": "City meeting, agenda and full packet",
+          "url": "https://cityofmebanenc.gov/meetings/city-council-meeting-december-7-2026/"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-07",
+          "label": "Fire station design agreement on agenda",
+          "time": "6 p.m. ET meeting"
+        }
+      ]
+    },
+    {
+      "id": "mebane-koury-annexation",
+      "topic": "local",
+      "area": "Mebane",
+      "status": "Council action",
+      "date": "2026-11-02",
+      "dateLabel": "Petition accepted",
+      "title": "Council accepts a 1.83-acre annexation petition off South Third Street Extension",
+      "change": "The December packet records that council accepted the Koury Corporation petition and the clerk’s certificate on November 2. Council set a December 7 public hearing to consider extending the city limits.",
+      "why": "For nearby landowners, the December hearing concerns jurisdiction and future city taxation of that parcel. Accepting the petition was an earlier procedural step.",
+      "publisher": "City of Mebane",
+      "verifiedOn": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Agenda item 5B, packet p. 61",
+          "url": "https://storage.googleapis.com/proudcity/mebanenc/2026/12/december-7-2026-council-packet-eca19afe.pdf#page=61"
+        },
+        {
+          "label": "City meeting, agenda and full packet",
+          "url": "https://cityofmebanenc.gov/meetings/city-council-meeting-december-7-2026/"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-07",
+          "label": "Annexation public hearing",
+          "time": "6 p.m. ET meeting"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "register",
+      "name": "North Carolina Register",
+      "topic": "water",
+      "url": "https://www.oah.nc.gov/documents/north-carolina-register",
+      "kind": "register",
+      "how": "Collect the latest dated issue links. Read the printed notice and check the final rule in the Administrative Code."
+    },
+    {
+      "id": "deq",
+      "name": "NC DEQ press releases",
+      "topic": "water",
+      "url": "https://www.deq.nc.gov/news/press-releases",
+      "kind": "news",
+      "how": "Discover dated official notices and read through to the order, award or meeting packet.",
+      "terms": [
+        "PFAS",
+        "water",
+        "chemours",
+        "groundwater",
+        "emerging contaminant"
+      ]
+    },
+    {
+      "id": "fr-pfas",
+      "name": "Federal Register • EPA",
+      "topic": "water",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "kind": "federal",
+      "how": "Query EPA documents for “PFAS”, newest first, within the prior 60 days. Check applicability to NC and the official GovInfo PDF before publishing."
+    },
+    {
+      "id": "dpi",
+      "name": "NC Department of Public Instruction",
+      "topic": "schools",
+      "url": "https://www.dpi.nc.gov/news/press-releases",
+      "kind": "news",
+      "how": "Inspect dated agency releases for charter, school-choice or enrollment developments. Confirm the final text with the board or General Assembly.",
+      "terms": [
+        "charter",
+        "enroll",
+        "school choice",
+        "parent advisory",
+        "exceptional children"
+      ]
+    },
+    {
+      "id": "doa",
+      "name": "NC Department of Administration",
+      "topic": "business",
+      "url": "https://www.doa.nc.gov/news/press-releases",
+      "kind": "news",
+      "how": "Collect recent contracting and certification announcements. Review the solicitation, amendments and certification portal.",
+      "terms": [
+        "procurement",
+        "purchas",
+        "certif",
+        "business",
+        "contract",
+        "vendor"
+      ]
+    },
+    {
+      "id": "dor",
+      "name": "NC Department of Revenue",
+      "topic": "tax",
+      "url": "https://www.ncdor.gov/news/press-releases",
+      "kind": "news",
+      "how": "Find statewide administrative notices. The tax statute and the dated notice control the affected period.",
+      "terms": [
+        "rate",
+        "withholding",
+        "filing",
+        "sales tax",
+        "revaluation",
+        "deadline",
+        "relief",
+        "tax system",
+        "tax season"
+      ]
+    },
+    {
+      "id": "bills",
+      "name": "NCGA bill lookup",
+      "topic": "property",
+      "url": "https://www.ncleg.gov/BillLookup",
+      "kind": "manual",
+      "how": "Run a weekly bill-keyword search for PFAS, planned community, charter and procurement. Check enrolled acts and session laws. For the two named bills, individual RSS desks also track actions automatically."
+    },
+    {
+      "id": "register-code",
+      "name": "NC Administrative Code",
+      "topic": "water",
+      "url": "https://www.oah.nc.gov/rules-division/participating-rulemaking-process/about-north-carolina-administrative-code",
+      "kind": "manual",
+      "how": "Check the codified rule and its history for the final effective date after a Register proposal."
+    },
+    {
+      "id": "chapter47f",
+      "name": "NCGA Chapter 47F",
+      "topic": "property",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_47F.html",
+      "kind": "manual",
+      "how": "Review the chapter’s currency notice and later session laws. Check deed-specific restrictions separately."
+    },
+    {
+      "id": "courts",
+      "name": "NC appellate opinions",
+      "topic": "property",
+      "url": "https://www.nccourts.gov/documents/appellate-court-opinions",
+      "kind": "manual",
+      "how": "Search published opinions and read the disposition in the filed opinion."
+    },
+    {
+      "id": "mebane",
+      "name": "Mebane City Council",
+      "topic": "local",
+      "url": "https://cityofmebanenc.gov/council-meetings/",
+      "kind": "city",
+      "how": "Collect dated city council meeting links. Read the agenda or packet and use approved minutes, adopted instruments or a later city record for the vote."
+    },
+    {
+      "id": "alamance",
+      "name": "Alamance County commissioners",
+      "topic": "local",
+      "url": "https://pub-alamance-nc.escribemeetings.com/",
+      "kind": "county",
+      "how": "Read the county’s eSCRIBE index for dated agenda and minutes links. The displayed date is the meeting date. Check adopted minutes and attachments for a decision."
+    },
+    {
+      "id": "county-tax",
+      "name": "Alamance County Tax Department",
+      "topic": "tax",
+      "url": "https://www.alamancecountync.gov/property_records/tax/2027_revaluation___appeals.php",
+      "kind": "manual",
+      "how": "Review the signed local tax schedule, adopted budget, revaluation and appeal notices for exact dates."
+    },
+    {
+      "id": "acs",
+      "name": "Alamance Community School admissions",
+      "topic": "schools",
+      "url": "https://www.alamancecommunityschool.net/admissions",
+      "kind": "manual",
+      "how": "Read the school calendar for the exact cycle and local-time cutoff. Confirm each school independently."
+    },
+    {
+      "id": "hawbridge",
+      "name": "Hawbridge admissions",
+      "topic": "schools",
+      "url": "https://thehawbridgeschool.org/Admissions/",
+      "kind": "manual",
+      "how": "Check the admissions office’s application window and official lottery access."
+    },
+    {
+      "id": "evp",
+      "name": "NC electronic Vendor Portal",
+      "topic": "business",
+      "url": "https://evp.nc.gov/",
+      "kind": "manual",
+      "how": "Review the official listing and addenda. Keep vendor credentials and registrations off this public site."
+    },
+    {
+      "id": "bill-h1212",
+      "name": "NCGA • HB 1212",
+      "topic": "property",
+      "url": "https://webservices.ncleg.gov/BillHistory/2025/H1212/RSS",
+      "kind": "bill",
+      "how": "Read the official bill-history RSS. Check the current bill text and session law for legal effect. At biennial rollover, configure a new source ID for each newly introduced bill."
+    },
+    {
+      "id": "bill-s1043",
+      "name": "NCGA • SB 1043",
+      "topic": "water",
+      "url": "https://webservices.ncleg.gov/BillHistory/2025/S1043/RSS",
+      "kind": "bill",
+      "how": "Read the official bill-history RSS. Check the current bill text and session law for legal effect. At biennial rollover, configure a new source ID for each newly introduced bill."
+    }
+  ],
+  "discovery": {
+    "register": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "NC Register, volume 41, issue 11",
+          "date": "2026-12-01",
+          "url": "https://files.nc.gov/oah/documents/2026-12/Volume-41-Issue-11-December-1-2026.pdf?VersionId=EdwF1G3ZCvyPC5uid7Aonv25RdHkQnxj"
+        },
+        {
+          "title": "NC Register, volume 41, issue 10",
+          "date": "2026-11-16",
+          "url": "https://files.nc.gov/oah/documents/2026-11/Volume-41-Issue-10-November-16-2026%202.pdf?VersionId=Q_6aLFUqmPnjYH7aE4sBhCv2YnOQcU61"
+        },
+        {
+          "title": "NC Register, volume 41, issue 9",
+          "date": "2026-11-02",
+          "url": "https://files.nc.gov/oah/documents/2026-11/Volume-41-Issue-09-November-2-2026.pdf?VersionId=bOraekXVTm88eVEYgCb9kugGEVpXzaTH"
+        },
+        {
+          "title": "NC Register, volume 41, issue 8",
+          "date": "2026-10-15",
+          "url": "https://files.nc.gov/oah/documents/2026-10/Volume-41-Issue-08-October-15-2026.pdf?VersionId=7gpynJWYDukV6yXP50bksAVJdnKviXFP"
+        },
+        {
+          "title": "NC Register, volume 41, issue 7",
+          "date": "2026-10-01",
+          "url": "https://files.nc.gov/oah/documents/2026-10/Volume-41-Issue-07-October-1-2026.pdf?VersionId=.NrT5DPS7iAYv9ljhv5z3UVB85kY5mV4"
+        },
+        {
+          "title": "NC Register, volume 41, issue 6",
+          "date": "2026-09-15",
+          "url": "https://files.nc.gov/oah/documents/2026-09/Volume-41-Issue-06-September-15-2026.pdf?VersionId=yr6x7riNPejU0eJ_XTmafb8hZl_fuNIc"
+        }
+      ]
+    },
+    "deq": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "State sees moderate water supply improvements from holiday rains",
+          "date": "2026-12-03",
+          "url": "https://www.deq.nc.gov/news/press-releases/2026/12/03/state-sees-moderate-water-supply-improvements-holiday-rains"
+        },
+        {
+          "title": "State Water Infrastructure Authority to meet in person, and via teleconference on Dec. 9, 2026",
+          "date": "2026-12-01",
+          "url": "https://www.deq.nc.gov/news/press-releases/2026/12/01/state-water-infrastructure-authority-meet-person-and-teleconference-dec-9-2026"
+        },
+        {
+          "title": "DEQ accepting comments on draft permit that limits PFAS from Sampson County landfill",
+          "date": "2026-11-23",
+          "url": "https://www.deq.nc.gov/news/press-releases/2026/11/23/deq-accepting-comments-draft-permit-limits-pfas-sampson-county-landfill"
+        }
+      ]
+    },
+    "fr-pfas": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Toxic Substances Control Act (TSCA) Section 8(a)(7) Reporting and Recordkeeping Requirements for Perfluoroalkyl and Polyfluoroalkyl Substances (Renewal)",
+          "date": "2026-11-13",
+          "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23125/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for"
+        }
+      ]
+    },
+    "dpi": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "Superintendent Green Announces Members of Statewide Parent Advisory Council",
+          "date": "2026-12-02",
+          "url": "https://www.dpi.nc.gov/news/press-releases/2026/12/02/superintendent-green-announces-members-statewide-parent-advisory-council"
+        },
+        {
+          "title": "NCDPI Office of Exceptional Children Marks 75 Years of Service",
+          "date": "2026-11-23",
+          "url": "https://www.dpi.nc.gov/news/press-releases/2026/11/23/ncdpi-office-exceptional-children-marks-75-years-service"
+        }
+      ]
+    },
+    "doa": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "Eligible HUB Businesses can become small business certified starting October 26",
+          "date": "2026-10-09",
+          "url": "https://www.doa.nc.gov/news/press-releases/2026/10/09/eligible-hub-businesses-can-become-small-business-certified-starting-october-26"
+        }
+      ]
+    },
+    "dor": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "NCDOR Selects Vendor For Tax System Modernization",
+          "date": "2026-10-23",
+          "url": "https://www.ncdor.gov/news/press-releases/2026/10/23/ncdor-selects-vendor-tax-system-modernization"
+        }
+      ]
+    },
+    "mebane": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "City Council Meeting: December 7, 2026",
+          "date": "2026-12-07",
+          "url": "https://cityofmebanenc.gov/meetings/city-council-meeting-december-7-2026/"
+        },
+        {
+          "title": "City Council Meeting: November 2, 2026",
+          "date": "2026-11-02",
+          "url": "https://cityofmebanenc.gov/meetings/20776/"
+        },
+        {
+          "title": "City Council Meeting: October 20, 2026",
+          "date": "2026-10-20",
+          "url": "https://cityofmebanenc.gov/meetings/city-council-meeting-october-20-2026/"
+        },
+        {
+          "title": "City Council Meeting: September 8, 2026",
+          "date": "2026-09-08",
+          "url": "https://cityofmebanenc.gov/meetings/city-council-meeting-september-8-2026/"
+        }
+      ]
+    },
+    "alamance": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "Agenda for Work Session 07 December 2026",
+          "date": "2026-12-07",
+          "url": "https://pub-alamance-nc.escribemeetings.com/FileStream.ashx?DocumentId=6194"
+        }
+      ]
+    },
+    "bill-h1212": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "House Chamber: Ref To Com On Rules, Calendar, and Operations of the House",
+          "date": "2026-05-05",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/H1212"
+        },
+        {
+          "title": "House Chamber: Passed 1st Reading",
+          "date": "2026-05-05",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/H1212"
+        },
+        {
+          "title": "House Chamber: Filed",
+          "date": "2026-04-30",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/H1212"
+        }
+      ]
+    },
+    "bill-s1043": {
+      "state": "ok",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "items": [
+        {
+          "title": "Senate Chamber: Ref To Com On Rules and Operations of the Senate",
+          "date": "2026-05-04",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/S1043"
+        },
+        {
+          "title": "Senate Chamber: Passed 1st Reading",
+          "date": "2026-05-04",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/S1043"
+        },
+        {
+          "title": "Senate Chamber: Filed",
+          "date": "2026-04-30",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/S1043"
+        }
+      ]
+    }
+  }
+}
